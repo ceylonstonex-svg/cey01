@@ -1,0 +1,6 @@
+{
+  "name": "Ceyvana ERP",
+  "description": "CEYVANA ERP & Manufacturing Management System with Real-time metrics, Recipe formulation, and AI analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
